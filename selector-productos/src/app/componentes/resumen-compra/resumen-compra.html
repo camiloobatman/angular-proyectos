@@ -1,0 +1,23 @@
+<section class="card shadow-sm p-4 bg-light">
+  <h3 class="h5 border-bottom pb-2 text-secondary">Resumen de Compra</h3>
+  
+  @if (producto()) {
+    <div class="my-2">
+      <p class="mb-1"><strong>Producto:</strong> {{ producto()?.nombre }}</p>
+      <p class="mb-1"><strong>Precio Unitario:</strong> ${{ producto()?.precio }}</p>
+      
+      <div class="d-flex align-items-center gap-2 my-3">
+        <strong class="me-2">Cantidad:</strong>
+        <button type="button" class="btn btn-sm btn-secondary" (click)="decrementar()">-</button>
+        <span class="px-3 fw-bold fs-5">{{ cantidad() }}</span>
+        <button type="button" class="btn btn-sm btn-secondary" (click)="incrementar()">+</button>
+      </div>
+
+      <div class="alert alert-success mt-3 mb-0">
+        <h4 class="h6 mb-0"><strong>Total:</strong> ${{ (producto()?.precio || 0) * cantidad() }}</h4>
+      </div>
+    </div>
+  } @else {
+    <p class="text-muted my-3">Seleccione un producto del catálogo para ver el resumen.</p>
+  }
+</section>

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.angular/
+.gradle/
+build/
+local.properties
+.env
+*.log
+.git-old/

@@ -1,0 +1,42 @@
+<h1 class="h1 center">Lotería de Uniempresarial</h1>
+
+<div class="center container">
+  <app-balota [valor]="number1()"></app-balota>
+  <app-balota [valor]="number2()"></app-balota>
+  <app-balota [valor]="number3()"></app-balota>
+  <app-balota [valor]="number4()"></app-balota>
+  <app-balota [valor]="number5()"></app-balota>
+</div>
+
+<div class="center">
+  <hr />
+  <button (click)="playLotery()" class="button">JUGAR</button>
+  <h2>{{ numberWin() }}</h2>
+
+  @if (numberWin() !== '') {
+    <button (click)="identificarGanadores()" class="button button-secundario">
+      IDENTIFICAR GANADORES
+    </button>
+  }
+
+  @if (mostrarGanadores()) {
+    <div class="seccion-ganadores">
+      <h3>🎉 Personas Ganadoras 🎉</h3>
+      @if (ganadores().length > 0) {
+        <ul>
+          @for (ganador of ganadores(); track ganador.numeroJugado) {
+            <li>
+              <strong>{{ ganador.nombres }} {{ ganador.apellidos }}</strong> (Boleto: {{ ganador.numeroJugado }})
+            </li>
+          }
+        </ul>
+      } @else {
+        <p>No hubo ningún ganador en este sorteo.</p>
+      }
+    </div>
+  }
+
+  <app-jugadores [jugadoresList]="listaJugadores"></app-jugadores>
+</div>
+
+<router-outlet />

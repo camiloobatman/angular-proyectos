@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lector QR UE</string>
+    <string name="title_activity_main">Lector QR UE</string>
+    <string name="package_name">co.edu.ue.qrscanner</string>
+    <string name="custom_url_scheme">co.edu.ue.qrscanner</string>
+</resources>

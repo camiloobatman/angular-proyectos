@@ -1,0 +1,26 @@
+:host {
+  display: inline-block;
+  width: 17%;
+  max-width: 4.5rem;
+  flex-shrink: 0;
+}
+
+.formaBalota {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: white;
+  background: radial-gradient(
+    circle at 30% 30%,
+    hsl(7, 100%, 60%) 10%,
+    hsl(7, 100%, 40%) 60%,
+    hsl(7, 100%, 15%) 100%
+  );
+  border-radius: 50%;
+  border: 1px solid black;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}

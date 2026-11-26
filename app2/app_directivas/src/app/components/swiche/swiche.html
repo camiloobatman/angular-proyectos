@@ -1,0 +1,27 @@
+<section>
+    <form>
+        <label for="estado">seleccione un estado:</label>
+        <select name="estado" id="estado" [(ngModel)]="status">
+            <option value="aprovado">Aprovado</option>
+            <option value="rechazo">Rechazo</option>
+            <option value="pendiente">Pendiente</option>
+        </select>
+    </form>
+    <section>   
+        <H3>Resultado1:{{status}}</H3>
+        @switch (status) {
+            @case ('aprovado') {
+                <p><b>Estado:</b>Aprovado.</p>
+            }
+            @case ('rechazo') {
+                <p><b>Estado:</b>Rechazado.</p>
+            }
+            @case ('pendiente') {
+                <p><b>Estado:</b>Pendiente.</p>
+            }
+            @default {
+                <p><b>Estado:</b>NO status.</p>
+            }
+        }
+    </section>
+</section>

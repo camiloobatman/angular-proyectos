@@ -1,0 +1,130 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  padding: 2rem 1rem;
+}
+
+.h1 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.center {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 2rem auto;
+  max-width: 700px;
+}
+
+/* Botón JUGAR */
+.button {
+  background: linear-gradient(135deg, #e53935 0%, #c62828 100%);
+  color: #ffffff;
+  border: none;
+  padding: 0.9rem 2.8rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(229, 57, 53, 0.4);
+  transition: all 0.25s ease;
+  display: inline-block;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #ef5350 0%, #b71c1c 100%);
+  box-shadow: 0 6px 20px rgba(229, 57, 53, 0.6);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+/* Botón Identificar Ganadores */
+.button-secundario {
+  background: linear-gradient(135deg, #3d35a0 0%, #28226d 100%);
+  color: #ffffff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 15px;
+  width: auto;
+  padding: 0.83rem 2rem;
+  box-shadow: 0 4px 15px rgba(61, 53, 160, 0.4);
+  transition: all 0.25s ease;
+  display: inline-block;
+}
+
+.button-secundario:hover {
+  background: linear-gradient(135deg, #4c43bd 0%, #1f1a58 100%);
+  box-shadow: 0 6px 20px rgba(61, 53, 160, 0.6);
+  transform: translateY(-2px);
+}
+
+.button-secundario:active {
+  transform: translateY(0);
+}
+
+/* Tarjeta de Ganadores */
+.seccion-ganadores {
+  margin: 25px auto;
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 550px;
+  background: rgba(49, 151, 149, 0.12);
+  border: 1px solid #319795;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.seccion-ganadores h3 {
+  margin-top: 0;
+  color: #4fd1c5;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.seccion-ganadores ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.seccion-ganadores li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+.seccion-ganadores li:last-child {
+  border-bottom: none;
+}

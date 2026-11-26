@@ -1,0 +1,92 @@
+.h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.center {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 20px auto;
+  width: 90%;
+}
+
+.button {
+  padding: 8px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.button-secundario {
+  background-color: #332E7A;
+  color: white;
+  border: none;
+  font-size: 1.2rem;
+  margin-top: 15px;
+  width: auto;
+  padding: 10px 25px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.seccion-ganadores {
+  margin: 20px auto;
+  padding: 15px;
+  width: 50%;
+  background-color: #e6fffa;
+  border: 2px solid #319795;
+  border-radius: 8px;
+}
+.h1 {
+  background-color: #CC3333;
+  color: aliceblue;
+  padding: 2%;
+  margin: 0;
+}
+
+.center {
+  text-align: center;
+}
+
+.contenedor-balotas {
+  background-color: #4a444a;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+.button {
+  width: 40%;
+  height: auto;
+  padding: 12px;
+  margin-top: 20px;
+  color: antiquewhite;
+  font-size: 1.8rem;
+  border-radius: 50px;
+  border: none;
+  background-color: #CC3333;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background-color: #a02323;
+}

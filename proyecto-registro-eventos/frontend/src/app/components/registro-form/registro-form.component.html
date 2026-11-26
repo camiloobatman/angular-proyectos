@@ -1,0 +1,55 @@
+<!-- Formulario reactivo de registro a talleres -->
+<div class="contenedor-pagina">
+
+  <div class="tarjeta-formulario">
+
+    <div class="encabezado">
+      <img src="logo-uniempresarial.png" alt="Uniempresarial" class="logo">
+      <h2>Registro de Eventos y Talleres Universitarios</h2>
+    </div>
+
+    <form [formGroup]="formulario" (ngSubmit)="onSubmit()">
+
+      <!-- Campo nombre, obligatorio -->
+      <div class="campo">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" formControlName="nombre">
+
+        <div *ngIf="nombre?.invalid && nombre?.touched">
+          <small *ngIf="nombre?.errors?.['required']">El nombre es obligatorio.</small>
+        </div>
+      </div>
+
+      <!-- Campo correo, obligatorio y con formato válido -->
+      <div class="campo">
+        <label for="correo">Correo</label>
+        <input id="correo" type="email" formControlName="correo">
+
+        <div *ngIf="correo?.invalid && correo?.touched">
+          <small *ngIf="correo?.errors?.['required']">El correo es obligatorio.</small>
+          <small *ngIf="correo?.errors?.['email']">El formato del correo no es válido.</small>
+        </div>
+      </div>
+
+      <!-- Select con los talleres que llegan de EventosService -->
+      <div class="campo">
+        <label for="tallerId">Taller</label>
+        <select id="tallerId" formControlName="tallerId">
+          <option value="" disabled selected>Selecciona un taller</option>
+          <option *ngFor="let taller of talleres" [value]="taller.id">
+            {{ taller.nombre }} ({{ taller.cupos }} cupos)
+          </option>
+        </select>
+
+        <div *ngIf="tallerId?.invalid && tallerId?.touched">
+          <small *ngIf="tallerId?.errors?.['required']">Debes seleccionar un taller.</small>
+        </div>
+      </div>
+
+      <button type="submit">Registrarse</button>
+
+    </form>
+
+  </div>
+
+</div>

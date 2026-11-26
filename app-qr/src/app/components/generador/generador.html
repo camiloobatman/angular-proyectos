@@ -1,0 +1,37 @@
+<div class="card">
+  <h2>Acceso Institucional</h2>
+  <p class="subtitle">Ingresa con tu correo institucional para generar tus credenciales QR y Barras.</p>
+
+  <div class="form-group">
+    <label>Correo Institucional</label>
+    <div class="input-wrapper">
+      <input 
+        type="email" 
+        [ngModel]="textoIngresado()" 
+        (ngModelChange)="textoIngresado.set($event)"
+        placeholder="usuario@uniempresarial.edu.co"
+      />
+    </div>
+    @if (mensajeError()) {
+      <p class="error-msg">{{ mensajeError() }}</p>
+    }
+    <button (click)="generarCodigos()" class="btn-primary">Generar Códigos</button>
+  </div>
+
+  <div class="outputs-container">
+    @if (qrDataUrl()) {
+      <div class="code-box">
+        <h3>Código QR</h3>
+        <img [src]="qrDataUrl()" alt="Código QR" />
+      </div>
+
+      <div class="code-box barcode-wrapper">
+        <h3>Código de Barras</h3>
+        <div class="svg-container">
+          <svg #barcodeCanvas></svg>
+        </div>
+        <p class="texto-codigo">{{ textoIngresado() }}</p>
+      </div>
+    }
+  </div>
+</div>

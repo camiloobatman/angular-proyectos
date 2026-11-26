@@ -1,0 +1,50 @@
+.card {
+  background: linear-gradient(135deg, #b01235, #800a22);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+  color: #ffffff;
+  margin-top: 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #0a192f, #0f2b48);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #0f2b48, #163a63);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.scanner-wrapper {
+  margin-top: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #000000;
+  min-height: 250px;
+}
+
+.result-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  color: #ffffff;
+  word-break: break-all;
+}

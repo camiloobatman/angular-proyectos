@@ -1,0 +1,14 @@
+<main class="container-sm">
+  <header>
+    <h1>{{ title }}</h1>
+    <section>
+      <p [innerHTML]="textP"></p>
+    </section>   
+    <section>
+      <input class="form-control form-control-lg" type="number" [(ngModel)]="age">
+      <button type="button" class="btn btn-primary mt-2" (click)="metodoClick()">Evento</button>
+    </section>
+  </header>
+</main>
+
+<router-outlet />

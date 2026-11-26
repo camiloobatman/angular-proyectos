@@ -1,0 +1,10 @@
+<div class="contenedor-jugadores">
+  <h3>Listado de Jugadores Registrados</h3>
+  <ul>
+    @for (jugador of jugadoresList(); track jugador.numeroJugado) {
+      <li>
+        <strong>{{ jugador.nombres }} {{ jugador.apellidos }}</strong> - Número apostado: {{ jugador.numeroJugado }}
+      </li>
+    }
+  </ul>
+</div>

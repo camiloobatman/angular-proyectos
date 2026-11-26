@@ -1,0 +1,16 @@
+<section class="card text-center h-100 p-3 shadow-sm" style="border: 2px solid #003366; border-radius: 12px; background-color: #ffffff;">
+  <div class="card-body d-flex flex-column justify-content-between p-2">
+    <h2 id="titulo-incrementar" class="h4" style="color: #003366;">
+      Componente hijo:<br>
+      <span style="font-family: 'Roboto', sans-serif; font-weight: 400;">Incrementar</span>
+    </h2>
+    
+    <p class="fs-6 my-3" style="color: #555;">
+      Valor recibido del padre: <strong>{{ valor() }}</strong>
+    </p>
+
+    <button type="button" class="btn text-white w-100 py-2 fs-5 fw-bold" style="background-color: #003366; border-radius: 8px;" (click)="incrementar()">
+      + Incrementar
+    </button>
+  </div>
+</section>

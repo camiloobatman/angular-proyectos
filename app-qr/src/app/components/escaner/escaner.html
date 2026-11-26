@@ -1,0 +1,19 @@
+<div class="card">
+  <h2>2. Escanear Código (QR / Barras)</h2>
+  <button (click)="toggleCamara()" class="btn-secondary">
+    {{ camaraActiva() ? 'Cerrar Cámara' : 'Abrir Cámara para Escanear' }}
+  </button>
+
+  @if (camaraActiva()) {
+    <div class="scanner-wrapper">
+      <zxing-scanner (scanSuccess)="onCodeResult($event)"></zxing-scanner>
+    </div>
+  }
+
+  @if (resultadoEscaneo()) {
+    <div class="result-box">
+      <strong>Resultado del Escaneo:</strong>
+      <p>{{ resultadoEscaneo() }}</p>
+    </div>
+  }
+</div>

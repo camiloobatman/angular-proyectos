@@ -1,0 +1,13 @@
+/* Estilos base de Ionic para que los componentes ion- se vean bien */
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+
+/* Utilidades de Ionic para espaciados y alineacion de texto */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/display.css";
+
+/* Estilos globales de la app, se pueden agregar mas abajo */

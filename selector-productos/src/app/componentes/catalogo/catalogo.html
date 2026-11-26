@@ -1,0 +1,27 @@
+<div class="container py-4">
+  <header class="text-center mb-4">
+    <h1 class="h2 text-primary">Catálogo de Productos</h1>
+  </header>
+
+  <div class="row g-4">
+    <div class="col-md-8">
+      <div class="row row-cols-1 row-cols-sm-2 g-3">
+        @for (prod of productos(); track prod.id) {
+          <div class="col">
+            <app-tarjeta-producto 
+              [producto]="prod" 
+              (seleccionado)="onProductoSeleccionado($event)">
+            </app-tarjeta-producto>
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <app-resumen-compra 
+        [producto]="productoSeleccionado()" 
+        [(cantidad)]="cantidadSeleccionada">
+      </app-resumen-compra>
+    </div>
+  </div>
+</div>
